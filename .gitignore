@@ -1,0 +1,28 @@
+﻿# Local/security setup materials
+セキュリティ/
+
+# Secrets and credentials
+.env
+.env.*
+*.env
+.envrc
+auth.json
+credentials.json
+service-account*.json
+*.pem
+*.key
+id_rsa*
+*.p12
+*.pfx
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime/dependency folders
+node_modules/
+.cache/
+.tmp/
+tmp/
